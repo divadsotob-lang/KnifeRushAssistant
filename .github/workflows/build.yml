@@ -1,0 +1,8 @@
+steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build APK
+        run: |
+          echo "Projekt ellenőrzése"
+          ls -la
